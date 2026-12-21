@@ -4,7 +4,7 @@ Static one-page site. No build step: open `index.html` in a browser to preview.
 
 ## Files
 - `index.html` – the whole page (text, styles, script)
-- `media/hero.mp4` – looping highlight reel at the top of the page
+- `media/award.jpg` – award photo shown at the top of the page
 - `media/clips/*.mp4` – 15 short looping therapy clips in the moving strip (with `.jpg` posters)
 - `media/full-session.mp4` – the full promo video with chapter buttons
 - `K-Subramonian-Resume.pdf` – downloadable resume

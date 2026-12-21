@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <title>K. Subramonian, pediatric physiotherapist</title>
-<meta name="claude:search" content="A one-page portfolio website for a senior pediatric physiotherapist. Short looping therapy clips scroll across the top like a gallery strip, each captioned with the exercise and its purpose, followed by the therapy progression, experience timeline, expertise and contact details. Bright therapy-room colours: deep blue, ball red and sunny yellow on white.">
+<meta name="claude:search" content="A one-page portfolio website for a senior pediatric physiotherapist. Short looping therapy clips scroll across the top like a gallery strip, each captioned with the exercise and its purpose, followed by the therapy progression, experience timeline, expertise and contact details. Award photo at the top, in a green and white colour scheme.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="K. Subramonian – Senior Pediatric Physiotherapist, Chennai. 25 years helping children with cerebral palsy, developmental delay, autism and sensory needs to roll, sit, stand and walk.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#0c1430);--ink:light-dark(#121a33,#eef1fb);--soft:light-dark(#4a5470,#b4bdd8);
---blue:light-dark(#1d3fb8,#5b7cff);--deep:#132a7a;--red:#e8402c;--sun:#ffc531;--card:light-dark(#f3f5fc,#16204a);--line:light-dark(#dfe4f2,#26326a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;
+--bg:#ffffff;--ink:#12261a;--soft:#4b5f52;
+--blue:#1b8a4a;--deep:#0d4a2a;--red:#178043;--sun:#cdeed8;--card:#eef8f1;--line:#d5ebdc}
+:root[data-theme=light]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
@@ -36,17 +36,20 @@ nav a:hover,nav a:focus-visible{opacity:1;color:var(--sun)}
 /* hero */
 .hero{background:var(--deep);color:#fff;padding-top:clamp(24px,4vw,56px);position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero p{color:#d6ddff;font-size:19px}
-.role{display:inline-block;background:var(--sun);color:#121a33;font-weight:800;padding:4px 14px;border-radius:99px;margin-bottom:18px;font-size:15px}
-.stage{aspect-ratio:16/9;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -20px #0009;position:relative;border:6px solid #fff}
+.hero p{color:#d4efdd;font-size:19px}
+.role{display:inline-block;background:var(--sun);color:#12261a;font-weight:800;padding:4px 14px;border-radius:99px;margin-bottom:18px;font-size:15px}
+.stage{margin:0;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -20px #0009;position:relative;border:6px solid #fff;background:#fff}
+.stage img{display:block;width:100%;height:auto}
+.stage figcaption{background:#fff;color:#12261a;font-size:15px;line-height:1.4;padding:10px 14px 8px}
+.stage figcaption b{color:var(--blue)}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;font-weight:800;text-decoration:none;background:var(--red);color:#fff;border:0;font:inherit;font-weight:800;cursor:pointer}
-.btn.ghost{background:transparent;border:2px solid #fff6}
+.btn.ghost{background:#fff;color:var(--deep);border:0}
 .btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
 .stats div{border-top:3px solid var(--sun);padding-top:8px}
 .stats strong{display:block;font-size:clamp(28px,3vw,38px);line-height:1}
-.stats span{font-size:14px;color:#c4ccf5}
+.stats span{font-size:14px;color:#b5dcc2}
 
 /* moving clip strip */
 .strip{background:var(--deep);padding:clamp(28px,4vw,48px) 0 clamp(36px,5vw,64px)}
@@ -58,12 +61,12 @@ nav a:hover,nav a:focus-visible{opacity:1;color:var(--sun)}
 .reel{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(5vw,16px) 10px;scrollbar-width:none}
 .reel::-webkit-scrollbar{display:none}
 .reel.auto{scroll-snap-type:none}
-.clip{flex:0 0 clamp(230px,24vw,300px);scroll-snap-align:start;background:#fff;color:#121a33;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px -14px #000a}
+.clip{flex:0 0 clamp(230px,24vw,300px);scroll-snap-align:start;background:#fff;color:#12261a;border-radius:18px;overflow:hidden;box-shadow:0 14px 30px -14px #000a}
 .clip .v{aspect-ratio:4/5;position:relative;background:#000}
-.clip .n{position:absolute;top:10px;left:10px;background:var(--sun);color:#121a33;font-weight:800;font-size:13px;padding:2px 10px;border-radius:99px}
+.clip .n{position:absolute;top:10px;left:10px;background:var(--sun);color:#12261a;font-weight:800;font-size:13px;padding:2px 10px;border-radius:99px}
 .clip div.t{padding:12px 16px 16px}
 .clip h3{margin:0 0 4px;font-size:18px}
-.clip p{margin:0;font-size:15px;color:#4a5470;line-height:1.4}
+.clip p{margin:0;font-size:15px;color:#4b5f52;line-height:1.4}
 
 /* journey */
 .journey{background:var(--bg)}
@@ -72,20 +75,20 @@ nav a:hover,nav a:focus-visible{opacity:1;color:var(--sun)}
 .stg{background:var(--card);border-radius:18px;padding:20px 18px;position:relative}
 .stg .bar{height:8px;border-radius:99px;background:var(--line);margin-bottom:16px;overflow:hidden}
 .stg .bar i{display:block;height:100%;background:var(--blue);border-radius:99px}
-.stg:last-child .bar i{background:var(--red)}
+.stg:last-child .bar i{background:var(--deep)}
 .stg ul{margin:0;padding-left:18px;font-size:15px;color:var(--soft);line-height:1.45}
 .stg li{margin-bottom:5px}
 .stg li b{color:var(--ink);font-weight:600}
 
 /* film */
-.film{background:var(--sun);color:#121a33}
+.film{background:var(--card);color:#12261a}
 .film .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
 .player{border-radius:18px;overflow:hidden;aspect-ratio:16/9;background:#000;box-shadow:0 20px 40px -20px #0007}
 .player video{object-fit:contain}
 .chap{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.chap button{width:100%;min-height:44px;display:flex;gap:12px;align-items:center;text-align:left;background:#fff8;border:0;border-radius:12px;padding:8px 14px;font:inherit;font-size:16px;color:#121a33;cursor:pointer}
+.chap button{width:100%;min-height:44px;display:flex;gap:12px;align-items:center;text-align:left;background:#fff8;border:0;border-radius:12px;padding:8px 14px;font:inherit;font-size:16px;color:#12261a;cursor:pointer}
 .chap button:hover,.chap button.on{background:#fff}
-.chap time{font-weight:800;color:var(--red);min-width:3.2em}
+.chap time{font-weight:800;color:#0f6a37;min-width:3.2em}
 .note{font-size:14px;opacity:.8;margin-top:12px}
 
 /* experience */
@@ -97,7 +100,7 @@ nav a:hover,nav a:focus-visible{opacity:1;color:var(--sun)}
 .job .at{color:var(--soft);font-size:15px;margin-bottom:6px}
 .span{height:10px;background:var(--line);border-radius:99px;margin:6px 0 10px;position:relative}
 .span i{position:absolute;top:0;bottom:0;background:var(--blue);border-radius:99px}
-.job:first-child .span i{background:var(--red)}
+.job:first-child .span i{background:var(--deep)}
 .job ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
 .skills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 28px}
 .skills span{background:var(--card);border-radius:99px;padding:6px 14px;font-size:15px;font-weight:600}
@@ -107,11 +110,11 @@ nav a:hover,nav a:focus-visible{opacity:1;color:var(--sun)}
 /* contact */
 .contact{background:var(--red);color:#fff}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
-.contact p{color:#ffe3de;font-size:19px}
+.contact p{color:#dcf3e3;font-size:19px}
 .cards{display:grid;gap:12px}
-.cards a{display:block;background:#fff;color:#121a33;text-decoration:none;border-radius:16px;padding:16px 20px;font-weight:800;font-size:20px}
-.cards a small{display:block;font-weight:600;font-size:14px;color:#4a5470}
-footer{background:var(--deep);color:#c4ccf5;font-size:14px;padding:22px max(5vw,16px)}
+.cards a{display:block;background:#fff;color:#12261a;text-decoration:none;border-radius:16px;padding:16px 20px;font-weight:800;font-size:20px}
+.cards a small{display:block;font-weight:600;font-size:14px;color:#4b5f52}
+footer{background:var(--deep);color:#b5dcc2;font-size:14px;padding:22px max(5vw,16px)}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 @media(max-width:980px){.stages{grid-template-columns:repeat(2,minmax(0,1fr))}.stg:last-child{grid-column:1/-1}}
@@ -139,9 +142,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div><strong>BPT</strong><span>Mangalore University</span></div>
     </div>
   </div>
-  <div class="stage">
-    <video id="heroV" src="media/hero.mp4" poster="media/hero.jpg" autoplay muted loop playsinline preload="auto" aria-label="Highlights of therapy sessions"></video>
-  </div>
+  <figure class="stage">
+    <img src="media/award.jpg" width="719" height="476" alt="K. Subramonian receiving an award on stage at the National Conference on Genetics for Future GENErations">
+    <figcaption><b>Honoured</b> at the National Conference on Genetics for Future GENErations · “Healthy Baby, Healthy Nation”</figcaption>
+  </figure>
 </div></header>
 
 <section class="strip" id="therapy" aria-label="Therapy clips">
